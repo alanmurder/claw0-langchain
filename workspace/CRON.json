@@ -1,0 +1,33 @@
+{
+  "tasks": [
+    {
+      "name": "daily_health_check",
+      "schedule": "0 9 * * *",
+      "action": "执行每日系统健康检查",
+      "enabled": true
+    },
+    {
+      "name": "weekly_report",
+      "schedule": "0 18 * * 5",
+      "action": "生成每周使用报告",
+      "enabled": true
+    },
+    {
+      "name": "memory_cleanup",
+      "schedule": "0 2 * * 0",
+      "action": "清理过期记忆数据",
+      "enabled": true
+    },
+    {
+      "name": "morning_greeting",
+      "schedule": "0 8 * * 1-5",
+      "action": "发送工作日早安问候",
+      "enabled": false
+    }
+  ],
+  "metadata": {
+    "timezone": "Asia/Shanghai",
+    "created_at": "2026-01-15T00:00:00",
+    "description": "Cron 任务配置文件"
+  }
+}

@@ -1,0 +1,23 @@
+# claw0-langchain - LangChain v1 Agent Gateway
+
+# LangChain v1 core (最新版本)
+langchain>=1.2.15
+langgraph>=1.1.6
+
+# Model providers
+langchain-openai>=1.1.12
+langchain-anthropic>=1.4.0
+
+# Persistence
+langgraph-checkpoint-sqlite>=3.0.0
+aiosqlite>=0.22.0
+
+# Vector operations (for Memory Store semantic search)
+numpy>=1.26.0
+
+# Tools
+python-dotenv>=1.0.0
+croniter>=2.0.0
+
+# Type support
+typing-extensions>=4.0.0
